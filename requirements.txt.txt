@@ -1,0 +1,14 @@
+Django>=4.2
+djangorestframework
+psycopg2-binary
+celery[redis]
+redis
+pytesseract
+Pillow
+ocrmypdf
+python-magic
+python-dotenv
+django-environ
+openai
+gunicorn
+django-cors-headers

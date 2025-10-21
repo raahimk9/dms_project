@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+
+# Django
+/static/
+media/
+*.log
+*.pot
+*.pyc
+db.sqlite3
+
+# Environment
+.env
+venv/
+.envrc
+
+# Docker
+*.pid
+*.sock
+*.pid.lock
+docker-compose.override.yml
+volumes/
+postgres_data/
+*.DS_Store
+
+# VS Code / IDEs
+.vscode/
+.idea/
+*.swp
